@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="241014"
+    android:versionName="1.30">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity
+            android:name=".PracticeProblemsMatterAndMaterials"
+            android:exported="false" />
+        <activity
+            android:name=".PracticeProblemsLifeAndLiving"
+            android:exported="false" />
+        <activity
+            android:name=".PracticeProblems"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".PracticeProblemsMatchingTable"
+            android:exported="false" />
+        <activity
+            android:name=".PracticeProblemsTerminology"
+            android:exported="false" />
+        <activity
+            android:name=".PracticeProblemsMultipleChoice"
+            android:exported="false" />
+        <activity
+            android:name=".SeptemberTests2025"
+            android:exported="false" />
+        <activity
+            android:name=".MarchTests2024"
+            android:exported="false" />
+        <activity
+            android:name=".MarchTest2024"
+            android:exported="false" />
+        <activity
+            android:name=".SeptemberTests"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".MarchTests"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".NovemberExams"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".JuneExams"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".MarchTests2022"
+            android:exported="false" />
+        <activity
+            android:name=".MarchTests2023"
+            android:exported="false" />
+        <activity
+            android:name=".MarchTests2025"
+            android:exported="false" />
+        <activity
+            android:name=".NovemberExams2021"
+            android:exported="false" />
+        <activity
+            android:name=".NovemberExams2022"
+            android:exported="false" />
+        <activity
+            android:name=".NovemberExams2023"
+            android:exported="false" />
+        <activity
+            android:name=".NovemberExams2024"
+            android:exported="false" />
+        <activity
+            android:name=".JuneExams2022"
+            android:exported="false" />
+        <activity
+            android:name=".JuneExams2023"
+            android:exported="false" />
+        <activity
+            android:name=".JuneExams2024"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".JuneExams2025"
+            android:exported="false" />
+        <activity
+            android:name=".MockExams2018"
+            android:exported="false" />
+        <activity
+            android:name=".MockExams2019"
+            android:exported="false" />
+        <activity
+            android:name=".MockExams2020"
+            android:exported="false" />
+        <activity
+            android:name=".MockExams2021"
+            android:exported="false" />
+        <activity
+            android:name=".MockExams2022"
+            android:exported="false" />
+        <activity
+            android:name=".MockExams2023"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments2025"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments2024"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments2023"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments2022"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments2021"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments2020"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments2019"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments2018"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments2017"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments2016"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments2015"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments2014"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments2012"
+            android:exported="false" />
+        <activity
+            android:name=".CreateAssessment"
+            android:exported="false" />
+        <activity
+            android:name=".SupplementaryExams"
+            android:exported="false" />
+        <activity
+            android:name=".Assessments"
+            android:exported="false" />
+        <activity
+            android:name=".MockExams"
+            android:exported="false" />
+        <activity
+            android:name=".MarchTests2021KZN"
+            android:exported="false" />
+        <activity
+            android:name=".JuneExams2022GP"
+            android:exported="false" />
+        <activity
+            android:name=".SeptemberTests2021"
+            android:exported="false" />
+        <activity
+            android:name=".Disclaimer"
+            android:exported="false" />
+        <activity
+            android:name=".SeptemberTests2015KZN"
+            android:exported="false" />
+        <activity
+            android:name=".SeptemberTests2016KZN"
+            android:exported="false" />
+        <activity
+            android:name=".JuneExams2025P2"
+            android:exported="false" />
+        <activity
+            android:name=".JuneExams2025P1"
+            android:exported="false" />
+        <activity
+            android:name=".NotesDocumentViewer"
+            android:exported="false" />
+        <activity
+            android:name=".PracticeProblemsDocumentViewer"
+            android:exported="false" />
+        <activity
+            android:name=".SeptemberTests2018KZN"
+            android:exported="false" />
+        <activity
+            android:name=".SeptemberTests2019KZN"
+            android:exported="false" />
+        <activity
+            android:name=".SeptemberTests2022"
+            android:exported="false" />
+        <activity
+            android:name=".NovemberExams2015"
+            android:exported="false" />
+        <activity
+            android:name=".NovemberExams2016"
+            android:exported="false" />
+        <activity
+            android:name=".NovemberExams2017"
+            android:exported="false" />
+        <activity
+            android:name=".NovemberExams2018"
+            android:exported="false" />
+        <activity
+            android:name=".NovemberExams2019"
+            android:exported="false" />
+        <activity
+            android:name=".NovemberExams2020"
+            android:exported="false" />
+        <activity
+            android:name=".JuneExams2019NW"
+            android:exported="false" />
+        <activity
+            android:name=".JuneExams2018NW"
+            android:exported="false" />
+        <activity
+            android:name=".JuneExams2017GP"
+            android:exported="false" />
+        <activity
+            android:name=".JuneExams2016GP"
+            android:exported="false" />
+        <activity
+            android:name=".MarchTests2018FS"
+            android:exported="false" />
+        <activity
+            android:name=".MarchTests2015KZN"
+            android:exported="false" />
+        <activity
+            android:name=".MarchTests2019KZN"
+            android:exported="false" />
+        <activity
+            android:name=".MarchTests2020LP"
+            android:exported="false" />
+        <activity
+            android:name=".MarchTests2016KZN"
+            android:exported="false" />
+        <activity
+            android:name=".ActivitiesDocumentViewer"
+            android:exported="false" />
+        <activity
+            android:name=".DocumentViewerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ExamDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".IebJuneExams"
+            android:exported="false" />
+        <activity
+            android:name=".IebNovemberExams"
+            android:exported="false" />
+        <activity
+            android:name=".Activities"
+            android:exported="false" />
+        <activity
+            android:name=".Ieb"
+            android:exported="false" />
+        <activity
+            android:name=".Notes"
+            android:exported="false" />
+        <activity
+            android:name=".SeptemberTests2023"
+            android:exported="false" />
+        <activity
+            android:name=".SupportUs"
+            android:exported="false" />
+        <activity
+            android:name=".Favorite"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".SeptemberTests2024"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".NovemberExams2022P2"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".NovemberExams2022P1"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".Examplers"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-1270794040007434~8023582996" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

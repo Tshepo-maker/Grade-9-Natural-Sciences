@@ -1,0 +1,44 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".NotesDocumentViewer">
+
+    <!-- AdMob Header Banner Ad -->
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/adViewHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        ads:adSize="BANNER"
+        ads:adUnitId="ca-app-pub-1270794040007434/7029106885" />
+
+    <!-- ScrollView containing PhotoView -->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/adViewHeader"
+        android:layout_above="@id/adViewFooter"
+        android:fillViewport="true">
+
+        <com.github.chrisbanes.photoview.PhotoView
+            android:id="@+id/imageView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/displayed_document"
+            android:scaleType="fitStart"
+            tools:ignore="MissingClass" />
+    </ScrollView>
+
+    <!-- AdMob Footer Banner Ad -->
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/adViewFooter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        ads:adSize="BANNER"
+        ads:adUnitId="ca-app-pub-1270794040007434/7029106885" />
+</RelativeLayout>

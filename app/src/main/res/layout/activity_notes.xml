@@ -1,0 +1,452 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activities">
+
+    <!-- ScrollView for Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/adViewFooter">
+
+        <!-- Content Layout for Buttons -->
+        <LinearLayout
+            android:id="@+id/contentLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Buttons for Paper1 -->
+            <LinearLayout
+                android:id="@+id/paper1Layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Button
+                    android:id="@+id/button_animal_nutrition"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_1_animal_nutrition"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+
+                <Button
+                    android:id="@+id/button_digestion_in_non"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_2_digestion_in_non_ruminants_and_ruminants"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+
+                <Button
+                    android:id="@+id/button_all_about_feed"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_3_all_about_feed_and_feed_flow_planning"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+
+                <Button
+                    android:id="@+id/button_animal_production_systems"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_4_animal_production_systems"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_animal_shelter"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_5_animal_shelter"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_behaviour_and_handling"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_6_behaviour_and_handling_of_farm_animals"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_the_male_production"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_7_the_male_production_system"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_the_female_production"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_8_the_female_production_system"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_naturing_mating_and"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_9_naturing_mating_and_other_forms_of_reproduction"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_fertilisation_and_pregnancy"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_10_fertilisation_and_pregnancy"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_the_birth_process"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_11_the_birth_process_parturition"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_lactation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_12_lactation"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_animal_health"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_13_animal_health"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_animal_diseases"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_14_animal_diseases"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_parasites_in_farms"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_15_parasites_in_farm_animals"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_plant_and_metallic"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_16_plant_in_matallic_salt_poisoning"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_basic_genetic_concerpts"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_17_basic_genetic_concepts"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_patterns_oh_inheritance"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_18_patterns_of_inheritance"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_variation_and_mutation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_19_variation_and_mutation"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_selection_and_breeding"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_20_selection_and_breeding"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_genetic_modification"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_21_genetic_modification"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_land_as_an"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_22_land_as_an_agri_production_factor"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_labour_as_an"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_23_labour_as_an_agri_production_factor"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_capital_as_an"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_24_capital_as_an_agri_production_factor"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_management_as_an"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_25_management_as_an_agri_production_factor"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_what_is_agricultural"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_26_what_is_agricultural_marketing"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_agricultural_marketing_systems"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_27_agricultural_marketing_systems"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_agricultural_enterpreneurship"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_28_agricultural_enterpreneurship"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+                <Button
+                    android:id="@+id/button_agri_business_plan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_29_agri_business_plan"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- AdMob Footer Banner Ad -->
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/adViewFooter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        ads:adSize="BANNER"
+        ads:adUnitId="ca-app-pub-1270794040007434/7029106885" />
+
+</RelativeLayout>

@@ -1,0 +1,91 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MarchTests">
+
+    <!-- ScrollView to make the content scrollable -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/adViewFooter"
+        android:fillViewport="true">
+
+        <!-- Content Layout Below Header -->
+        <LinearLayout
+            android:id="@+id/contentLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_margin="16dp"
+            android:background="@color/CardBackground"
+            android:gravity="center_horizontal"
+            android:padding="8dp">
+
+            <Button
+                android:id="@+id/button_june_exams_2025"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/_2025_june_exam"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:background="@color/BlueJsdt"
+                android:textAllCaps="false"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/button_june_exams_2024"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/_2024_june_exam1"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:background="@color/BlueJsdt"
+                android:textAllCaps="false"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/button_june_exams_2023"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/_2023_june_exam1"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:background="@color/BlueJsdt"
+                android:textAllCaps="false"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/button_june_exams_2022"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/_2022_june_exam1"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:background="@color/BlueJsdt"
+                android:textAllCaps="false"
+                android:layout_marginBottom="10dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- AdMob Footer Banner Ad -->
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/adViewFooter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        ads:adSize="BANNER"
+        ads:adUnitId="ca-app-pub-1270794040007434/7029106885" />
+
+</RelativeLayout>

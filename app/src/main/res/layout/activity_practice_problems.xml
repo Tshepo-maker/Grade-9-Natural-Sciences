@@ -1,0 +1,238 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="za.co.jsdtsolutions.grade9naturalsciences">
+
+    <!-- Horizontal layout for Paper1 and Paper2 buttons -->
+    <LinearLayout
+        android:id="@+id/paperButtonsLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/button_paper1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/term_1_and_2"
+            android:textColor="@android:color/white"
+            android:background="@color/BlueJsdt"
+            android:textStyle="bold"
+            android:padding="12dp"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/button_paper2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/term_3_and_4"
+            android:textColor="@android:color/white"
+            android:background="@android:color/black"
+            android:textStyle="bold"
+            android:padding="12dp"
+            android:textAllCaps="false" />
+    </LinearLayout>
+
+    <!-- ScrollView for Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/paperButtonsLayout"
+        android:layout_above="@id/adViewFooter">
+
+        <!-- Content Layout for Buttons -->
+        <LinearLayout
+            android:id="@+id/contentLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Buttons for Paper1 -->
+            <LinearLayout
+                android:id="@+id/paper1Layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+
+                <Button
+                    android:id="@+id/button_multiple_choice_pp1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_1_multiple_choice"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+
+                <Button
+                    android:id="@+id/button_terminology_pp1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_2_terminology"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:textAllCaps="false"
+                    android:background="@color/BlueJsdt"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp"/>
+
+
+                <Button
+                    android:id="@+id/button_matching_table_pp1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_3_matching_table"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+
+                <Button
+                    android:id="@+id/button_life_and_living"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_4_life_and_living"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp"/>
+
+
+                <Button
+                    android:id="@+id/button_matter_and_materials"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_5_matter_and_materials"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                android:id="@+id/paper2Layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <Button
+                    android:id="@+id/button_multiple_choice_pp2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_1_multiple_choice"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+
+                <Button
+                    android:id="@+id/button_terminology_pp2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_2_terminology"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+
+                <Button
+                    android:id="@+id/button_matching_table_pp2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_3_matching_table"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+
+                <Button
+                    android:id="@+id/button_energy_and_change"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_4_energy_and_change"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+
+                <Button
+                    android:id="@+id/button_planet_and_beyond"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_5_planet_earth_and_beyond"
+                    android:textSize="18sp"
+                    android:padding="12dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/BlueJsdt"
+                    android:textAllCaps="false"
+                    android:gravity="start"
+                    android:layout_marginBottom="5dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- AdMob Footer Banner Ad -->
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/adViewFooter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        ads:adSize="BANNER"
+        ads:adUnitId="ca-app-pub-1270794040007434/9905996562" />
+
+</RelativeLayout>
